@@ -26,7 +26,7 @@ ls -l /dev/cu.*
 # install Node Version Manager (nvm)
 curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash
 
-# add these line to your ~/.bash_profile
+# add these two lines to your ~/.bash_profile (to make sure `nvm` is loaded into your terminal shell properly)
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh" # This loads nvm
     
