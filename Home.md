@@ -23,19 +23,49 @@ ls -l /dev/cu.*
 
 ### Install the server prerequisites
 ```
-    # install Node Version Manager (nvm)
-    curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash
+# install Node Version Manager (nvm)
+curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash
     
-    # install node version v10
-    nvm install v10 --lts
+# install node version v10
+nvm install v10 --lts
 ```
 If you haven't cloned this repository (ie. you don't have a local copy):
 ```
-    git clone https://github.com/jamezilla/p5bots
+git clone https://github.com/jamezilla/p5bots
+```
+
+### Verification
+Check these things to make sure your environment is set up correctly.
+
+Make sure `nvm` is pointing to the right version of node:
+```
+nvm current
+```
+This should return something like:
+```
+v10.15.x
+```
+Make sure `node` is pointing to the right executable:
+```
+which node
+```
+This should return something like:
+```
+/Users/<your username>/.nvm/versions/node/v10.15.x/bin/node
+```
+
+Make sure `npm` is pointing to the right executable:
+```
+which npm
+```
+This should return something like:
+```
+/Users/<your username>/.nvm/versions/node/v6.4.x/bin/npm
 ```
 
 ### Run the server
 ```bash
-    cd src/p5bots-server
-    node ./app.js
+cd src/p5bots-server
+node ./app.js
 ```
+
