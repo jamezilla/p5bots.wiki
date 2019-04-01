@@ -21,15 +21,21 @@ List your serial ports:
 ls -l /dev/cu.*
 ```
 
-### Run the server
-
-```bash    
+### Install the server prerequisites
+```
     # install Node Version Manager (nvm)
     curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.34.0/install.sh | bash
     
     # install node version v10
     nvm install v10 --lts
-    
-   cd src/p5bots-server
-   node ./app.js
+```
+If you haven't cloned this repository (ie. you don't have a local copy):
+```
+    git clone https://github.com/jamezilla/p5bots
+```
+
+### Run the server
+```bash
+    cd src/p5bots-server
+    node ./app.js
 ```
