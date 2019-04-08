@@ -13,14 +13,6 @@
 1. Upload `File > Examples > Firmata > StandardFirmata` to your board.
 3. Write down the port your board is using; you will need it in your sketch.
 
-
-### Command line fu
-
-List your serial ports:
-```
-ls -l /dev/cu.*
-```
-
 ### Install the server prerequisites
 ```
 # install Node Version Manager (nvm)
@@ -33,10 +25,7 @@ export NVM_DIR="$HOME/.nvm"
 # install node version v10
 nvm install v10 --lts
 ```
-If you haven't cloned this repository (ie. you don't have a local copy):
-```
-git clone https://github.com/jamezilla/p5bots
-```
+Download an archive of the code from this repository: https://github.com/jamezilla/p5bots/archive/master.zip
 
 ### Verification
 Check these things to make sure your environment is set up correctly.
