@@ -75,4 +75,12 @@ grunt server
 ```
 
 ###Examples
-Open the file `p5bots-master/examples/index.html` in your web browser.
+Connect your teensy to your computer's USB port.
+
+Run this command to find the name of the serial port your teensy is using:
+```bash
+ls -l /dev/cu.*
+```
+Open the file `p5bots-master/examples/board.js` in a text editor and replace `usbmodem5423051` with the value for your computer.
+
+Open the file `p5bots-master/examples/index.html` in your web browser, you should now be able to click through these examples and run them.
