@@ -60,10 +60,15 @@ This should return something like:
 Download and unzip an archive of the code from this repository: https://github.com/jamezilla/p5bots/archive/master.zip
 
 In terminal, change directories to the `p5bots-master` folder, and run the following command to install all the packages needed by the server:
-
 ```bash
 npm install
 ```
+
+Install the `grunt` task runner:
+```bash
+npm install -g grunt-cli
+```
+
 You should now be ready to start the server:
 ```bash
 grunt server
