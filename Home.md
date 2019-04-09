@@ -25,7 +25,6 @@ export NVM_DIR="$HOME/.nvm"
 # install node version v10
 nvm install v10 --lts
 ```
-Download an archive of the code from this repository: https://github.com/jamezilla/p5bots/archive/master.zip
 
 ### Verification
 Check these things to make sure your environment is set up correctly.
@@ -57,8 +56,16 @@ This should return something like:
 ```
 
 ### Run the server
+
+Download and unzip an archive of the code from this repository: https://github.com/jamezilla/p5bots/archive/master.zip
+
+In terminal, change directories to the `p5bots` folder, and run the following command to install all the packages needed by the server:
+
 ```bash
-cd src/p5bots-server
-node ./app.js
+npm install
+```
+You should now be ready to start the server:
+```bash
+grunt server
 ```
 
