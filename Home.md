@@ -74,3 +74,5 @@ You should now be ready to start the server:
 grunt server
 ```
 
+###Examples
+Open the file `p5bots-master/examples/index.html` in your web browser.
